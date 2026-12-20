@@ -38,4 +38,10 @@ Certified in AI Fundamentals (IBM SkillsBuild) and Developing AI Applications wi
 
 **Machine Learning:** scikit-learn, pandas, NumPy
 
-**Workflow:** Git, GitHub
+**Workflow:**
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+</p>
